@@ -1,2 +1,3 @@
 # DIWALI-SALES-DATA-ANALYSTS
-Python_Diwali_Sales_Analysis
+Python project To Analyze Diwali sales data to improve customer experience and sales
+
